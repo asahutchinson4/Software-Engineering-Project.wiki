@@ -7,12 +7,12 @@ The da Baby, Delivery App, project is a case study in Principles of Software Eng
 The da Baby Application is a mobile app that allows users to order groceries and have them delivered to their homes. This Wiki details the design of the application through three Sprints. Application functionality, application architecture, project constraints, effort estimates, schedule estimates, and technology choices are detailed for each Sprint.
 
 ## Table of Contents
-* [System Inception](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception)
-* [Updated System Inception](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Updated-System-Inception)
+* [System Inception](https://github.com/asahutchinson4/Software-Engineering-Project/wiki/System-Inception)
+* [Updated System Inception](https://github.com/asahutchinson4/Software-Engineering-Project/wiki/Updated-System-Inception)
 * Sprint 1
-  * [Sprint 1 Inception](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception)
-  * [Sprint 1 Elaboration](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Elaboration)
-  * [Sprint 1 Construction](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Construction)
+  * [Sprint 1 Inception](https://github.com/asahutchinson4/Software-Engineering-Project/wiki/Sprint-1-Inception)
+  * [Sprint 1 Elaboration](https://github.com/asahutchinson4/Software-Engineering-Project/wiki/Sprint-1-Elaboration)
+  * [Sprint 1 Construction](https://github.com/asahutchinson4/Software-Engineering-Project/wiki/Sprint-1-Construction)
 * Sprint 2
   * Sprint 2 Inception
   * Sprint 2 Elaboration
